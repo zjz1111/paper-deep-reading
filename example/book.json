@@ -1,0 +1,61 @@
+{
+  "id": "PAPER DEEP READING    /    SPECTROSCOPY",
+  "head": "英中对照  /  原创示例",
+  "title": "How wide is a resonance? · 读懂共振线宽",
+  "expect": {
+    "pages": 1,
+    "pairs": 4,
+    "figures": 1,
+    "equations": 2
+  },
+  "pages": [
+    {
+      "title": "怎样读出共振峰的线宽？",
+      "subtitle": "How wide is a resonance?",
+      "blocks": [
+        {
+          "id": "definition",
+          "en": "Two peaks can have the same height but different widths. For an isolated Lorentzian peak, the full width at half maximum (FWHM) is $\\Gamma$.",
+          "zh": "两个峰可以一样高，线宽却不同。对于孤立的洛伦兹峰，半高全宽（FWHM）由参数 $\\Gamma$ 给出。"
+        },
+        {
+          "eq": "I(\\nu)=B+\\frac{A}{1+4(\\nu-\\nu_0)^2/\\Gamma^2}\\,.",
+          "tag": 1
+        },
+        {
+          "figure": "lines.pdf",
+          "width": 0.91
+        },
+        {
+          "id": "fig1",
+          "en": "\\textbf{Figure 1.} The two curves reach the same maximum. The dots mark the half-height crossings of the broader peak.",
+          "zh": "图 1　两条曲线的峰顶等高。圆点标出了宽峰两侧的半高位置。"
+        },
+        {
+          "kind": "译者注  /  半高从哪里算起？",
+          "note": "先扣除背景 $B$。若背景为 $0.2$，峰顶为 $1.0$，半高线就在 $0.2+(1.0-0.2)/2=0.6$ 处。直接在 $0.5$ 处读数，会把线宽估大。"
+        },
+        {
+          "id": "crossings",
+          "label": "从图上读数",
+          "loc": "示例  /  式（2）",
+          "en": "At half height, the signal equals $B+A/2$. Solving Eq. (1) gives two frequencies. Their separation is the linewidth.",
+          "zh": "在半高处，信号为 $B+A/2$。解式（1）可得到两个频率，二者之差就是线宽。"
+        },
+        {
+          "eq": "\\nu_\\pm=\\nu_0\\pm\\frac{\\Gamma}{2},\\qquad \\nu_+-\\nu_-=\\Gamma.",
+          "tag": 2
+        },
+        {
+          "id": "width",
+          "en": "For the broader peak, the crossings occur at detunings of $-2$ and $+2$ MHz. The measured width is therefore $4$ MHz.",
+          "zh": "宽峰的两个交点分别位于 $-2$ 和 $+2$ MHz 的失谐处，因此读出的半高全宽为 $4$ MHz。"
+        },
+        {
+          "kind": "实验提示  /  扫频步长",
+          "note": "实际采样点常常落在半高线两侧。可以在相邻两点间插值，再把扫频步长减半，检查得到的线宽是否稳定。图中曲线由式（1）生成。"
+        }
+      ]
+    }
+  ]
+}

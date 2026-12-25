@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文英中精读"
+  short_description: "从论文 PDF 或 LaTeX 源码制作逐段对照、保留公式并带研究注解的精读本"
+  default_prompt: "用 $paper-deep-reading 把这篇论文排成可复制的英中逐段对照精读本，结合当前课题添加注解。"

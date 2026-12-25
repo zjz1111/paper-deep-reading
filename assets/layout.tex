@@ -1,0 +1,41 @@
+% XeLaTeX-compatible engine. Pass -Z search-path=C:\Windows\Fonts to Tectonic
+\documentclass{article}
+\usepackage{fontspec,amsmath,xcolor,graphicx}
+\pdfpagewidth=210mm\pdfpageheight=297mm
+\setlength{\textwidth}{170mm}\setlength{\textheight}{249mm}
+\setlength{\oddsidemargin}{-5.4mm}\setlength{\topmargin}{-13mm}
+\setlength{\headheight}{15pt}\setlength{\headsep}{15pt}\setlength{\footskip}{24pt}
+\setlength{\parindent}{0pt}
+\definecolor{ink}{HTML}{182F45}\definecolor{sea}{HTML}{006D69}
+\definecolor{mist}{HTML}{ECF6F4}\definecolor{dim}{HTML}{566A79}
+\font\bodycn="[STSONG.TTF]" at 10.8pt
+\font\notecn="[STSONG.TTF]" at 10pt
+\font\labelcn="[simhei.ttf]" at 10pt
+\font\smallcn="[simhei.ttf]" at 9pt
+\font\titlecn="[simhei.ttf]" at 19pt
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1pt
+\raggedbottom
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\sourceid}{@@ID@@}
+\newcommand{\runhead}{@@HEAD@@}
+\makeatletter
+\def\@oddhead{\vbox{\hbox to \textwidth{\color{sea}\small\bfseries\sourceid\hfil {\smallcn\runhead}}\vskip4pt\color{sea}\hrule}}
+\def\@oddfoot{\vbox{\color{dim}\hrule\vskip5pt\hbox to\textwidth{\smallcn 英中逐段精读\quad / \quad 绿色区域为译者注解\hfil \small\bfseries \thepage}}}
+\makeatother
+\newcommand{\pagetitle}[2]{\par{\color{ink}\titlecn #1\par}\vskip4pt{\small\color{sea}#2\par}\vskip10pt}
+\newcommand{\tagline}[2]{\par\addvspace{8pt}{\color{sea}\labelcn #1\hfill{\color{dim}\smallcn #2}\par}\vskip6pt}
+\newcommand{\pair}[2]{\par\noindent\begin{minipage}[t]{.48\linewidth}\raggedright\baselineskip=12.9pt\relax #1\end{minipage}\hfill\begin{minipage}[t]{.48\linewidth}\bodycn\baselineskip=15.9pt\relax #2\end{minipage}\par\smallskip}
+\newcommand{\commentary}[2]{\par\addvspace{7pt}\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{mist}{\begin{minipage}{\dimexpr\linewidth-18pt\relax}\color{sea}\labelcn #1\par\smallskip\color{ink}\notecn\baselineskip=14.3pt\relax #2\end{minipage}}\par\endgroup}
+\newcommand{\pictureblock}[2]{\par\noindent\makebox[\linewidth][c]{\includegraphics[width=#2\linewidth,keepaspectratio]{#1}}\par\medskip}
+\AddToHook{shipout/background}{\special{papersize=210mm,297mm}}
+\begin{document}
+\special{papersize=210mm,297mm}
+\color{ink}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{5pt}
+\setlength{\belowdisplayshortskip}{6pt}
+@@PAGES@@
+\end{document}

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+*.aux
+*.log
+*.xdv
+review/
+qa.txt
+edition.tex
+*.pdf
+!example/edition.pdf
+!example/lines.pdf
+evidence/
+src_review/
+.env
